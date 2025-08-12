@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Add Product</h2>
+<form th:action="@{/add}" method="post" th:object="${product}">
+    Name: <input th:field="*{name}" /><br/>
+    Price: <input th:field="*{price}" /><br/>
+    Category: <input th:field="*{category}" /><br/>
+    <button type="submit">Add</button>
+</form>
+</body>
+</html>
